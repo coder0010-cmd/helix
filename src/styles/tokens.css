@@ -1,0 +1,28 @@
+/**
+ * HELIX Design System Tokens
+ * --------------------------
+ * Isolated CSS variables so HELIX maintains visual independence
+ * and can later be mounted or themed cleanly in another host shell.
+ */
+:root {
+  --hlx-bg-primary: #081a16;
+  --hlx-bg-secondary: #0d211b;
+  --hlx-bg-card: #112d25;
+  --hlx-bg-elevated: #19382d;
+
+  --hlx-accent-primary: #368363;
+  --hlx-accent-mint: #9bcbb0;
+  --hlx-accent-gold: #c5aa78;
+
+  --hlx-text-primary: #f0f2e9;
+  --hlx-text-secondary: #a5b5aa;
+
+  --hlx-border-subtle: rgba(155, 203, 176, 0.14);
+  --hlx-border-strong: rgba(155, 203, 176, 0.28);
+  --hlx-border-gold: rgba(197, 170, 120, 0.34);
+
+  --hlx-font-display: 'Manrope', system-ui, -apple-system, sans-serif;
+  --hlx-font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --hlx-font-serif: 'Cormorant Garamond', Georgia, serif;
+  --hlx-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
