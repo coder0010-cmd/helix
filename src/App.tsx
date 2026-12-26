@@ -13,6 +13,8 @@ import { ResearchLibraryView } from './components/modules/ResearchLibraryView';
 import { TranscriptionModuleView } from './components/modules/TranscriptionModuleView';
 import { TranslationModuleView } from './components/modules/TranslationModuleView';
 import { getModuleById } from './data';
+import { AxiomCopilot } from './components/AxiomCopilot';
+import { HELIX_AXIOM_KNOWLEDGE } from './data/axiomConfig';
 import type {
   EducationLayer,
   ModuleId,
@@ -277,6 +279,8 @@ export function App() {
           </span>
         </footer>
       </main>
+
+      <AxiomCopilot knowledge={HELIX_AXIOM_KNOWLEDGE} />
     </div>
   );
 }
