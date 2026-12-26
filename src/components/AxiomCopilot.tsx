@@ -127,7 +127,7 @@ export function AxiomCopilot({ knowledge }: { knowledge: AxiomProjectKnowledge }
         signal: controller.signal,
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          message: `[Active Project: ${knowledge.projectName}] ${query}`,
+          message: `[Active Project: ${knowledge.projectName} — Use plain Unicode math like E/ρ, σ/ρ, L/D, ≤, ≥, no LaTeX $...$] ${query}`,
           history: historyPayload,
           projectContext: knowledge.contextDossier.slice(0, 4400),
         }),
